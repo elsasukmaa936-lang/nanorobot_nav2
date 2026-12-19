@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>nanorobot_description</name>
+  <version>0.1.0</version>
+  <description>NanoRobot URDF and meshes (ROS 2 port of Bingda Robot nanorobot_description)</description>
+  <maintainer email="you@example.com">Elsa</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

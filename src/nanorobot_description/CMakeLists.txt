@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.8)
+project(nanorobot_description)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY meshes DESTINATION share/${PROJECT_NAME})
+install(FILES urdf/robot_description.urdf DESTINATION share/${PROJECT_NAME}/urdf)
+install(FILES LICENSE DESTINATION share/${PROJECT_NAME})
+ament_package()
